@@ -9,7 +9,7 @@ I study Control and Automation Engineering at Yıldız Technical University. I w
 | Project | What it is | Built with |
 |---|---|---|
 | [Physical KTANE bomb](https://github.com/bugrapay/ktane-physical-bomb) | A real, playable version of *Keep Talking and Nobody Explodes* | PIC16F887, C, Raspberry Pi, Flask |
-| [Wearable safety system](https://github.com/bugrapay/cdtp_gr100) | Fall and heart rate monitoring with a phone app | ESP32, Bluetooth LE, Flutter |
+| [Wearable safety system](https://github.com/bugrapay/esp32-health-wristband) | Fall and heart rate monitoring with a phone app | ESP32, Bluetooth LE, Flutter |
 | [NetflixDB](https://github.com/bugrapay/NetflixDB) | REST API for accounts and a film catalogue | Python, Flask, SQLite |
 | [VoteApp](https://github.com/bugrapay/VoteApp) | REST API for accounts and a follow network | Python, Flask, SQLite |
 
